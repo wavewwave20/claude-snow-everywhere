@@ -1,33 +1,50 @@
-# claude snow everywhere
+<p align="center">
+  <img src="assets/hero.png" width="100%" alt="claude snow everywhere · A little snowfall for your Mac.">
+</p>
 
-A macOS menu bar app inspired by the snowfall on [Claude](https://claude.ai/). Snow settles along the bottom of each display. Roll a snowball, throw it to another screen, or stack as many as you like.
+<p align="center">
+  <a href="https://github.com/wavewwave20/claude-snow-everywhere/releases/download/v1.2/claude-snow-everywhere-1.2.dmg"><img src="assets/download.png" width="222" alt="Download for macOS"></a>
+  <br>
+  macOS 13 or later · Apple silicon &amp; Intel · <a href="https://github.com/wavewwave20/claude-snow-everywhere/releases/tag/v1.2">v1.2</a>
+</p>
 
-**[Download the Mac installer](https://github.com/wavewwave20/claude-snow-everywhere/releases/download/v1.2/claude-snow-everywhere-1.2.dmg)** · macOS 13 or later · Apple silicon and Intel
+---
 
-## Install
+<img align="right" src="assets/snowman.png" width="30%" alt="An eight-ball snowman with a carrot nose and an orange scarf standing at the bottom of the screen.">
 
-Open the DMG, drag **claude snow everywhere** into **Applications**, then launch it. Look for the snowflake in the menu bar.
+### How tall can you go?
 
-The app is ad hoc signed and has not been notarized by Apple. macOS may block the first launch. See [Apple’s guidance on opening apps from unidentified developers](https://support.apple.com/guide/mac-help/mh40616/mac).
+This snowman is eight snowballs tall. **There’s no limit to how many you can stack.**
 
-## Build a snowman
+Snow falls across your Mac and collects along the bottom of every display. Move your pointer slowly through the snow to roll a ball. The farther you roll it, the bigger it gets.
 
-- Move the pointer slowly across the snow to roll a ball.
-- Drag a ball to move it between displays. Flick and release to throw it.
-- Put a ball on top of another. If the new ball is larger than the one directly below it, the whole snowman collapses. Equal or smaller balls can stack without a height limit.
+**Stack them up.** Drag one snowball onto another. Keep each new ball the same size or smaller than the one below it. A bigger ball on top brings the whole snowman down.
 
-Use the snowflake menu to toggle snowfall, disable snowball interactions, reset the snow, or quit.
+**Throw one across screens.** Drag a snowball to another display, or flick and release to send it flying.
 
-## Build from source
+<br clear="right">
 
-With Xcode installed, run the following commands from the repository root.
+### Get started
+
+1. Open the DMG and drag **claude snow everywhere** into **Applications**.
+2. Launch the app and look for the snowflake in your menu bar.
+3. Use the menu to turn snowfall on or off, disable snowball interactions, or reset the snow.
+
+The app is ad hoc signed and has not been notarized by Apple. If macOS blocks the first launch, see [Apple’s guidance on apps from unidentified developers](https://support.apple.com/guide/mac-help/mh40616/mac).
+
+<details>
+<summary>Build from source</summary>
+
+With Xcode installed, run these commands from the repository root.
 
 ```sh
 ./build.sh
 open "claude snow everywhere.app"
 ```
 
-## Copyright and attribution
+</details>
+
+### Copyright and attribution
 
 Original Claude interface, snowfall effect, and snowman artwork © Anthropic, PBC and its licensors. All rights reserved. The app icon is based on the snowman from Claude.
 
