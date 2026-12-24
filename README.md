@@ -1,4 +1,8 @@
 <p align="center">
+  <em>I got frustrated trying to build a snowman in Claude. I couldn’t even stack three snowballs.</em>
+</p>
+
+<p align="center">
   <img src="assets/hero.png" width="100%" alt="claude snow everywhere · A little snowfall for your Mac.">
 </p>
 
