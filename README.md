@@ -1,5 +1,5 @@
 <p align="center">
-  <em>I got frustrated trying to build a snowman in Claude. I couldn’t even stack three snowballs.</em>
+  <em>I got frustrated trying to build a snowman in Claude. Every time I added a fourth snowball, the whole thing fell apart.</em>
 </p>
 
 <p align="center">
